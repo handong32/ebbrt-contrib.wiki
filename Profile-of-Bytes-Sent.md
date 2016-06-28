@@ -2,7 +2,6 @@
 
 
 ### 1 Backend Node
-* 1 iter: 42669432l bytes
-* 2 iter: 
-* 4 iter: 
+* 1 iter: 42,669,432 bytes
+* 4 iter: 75,718,344 bytes
 * 9 iter: 
