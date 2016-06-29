@@ -8,6 +8,6 @@
 
 
 ### 3 Backend Nodes
-* 1 iter:  bytes
+* 1 iter: 128,007,660 bytes
 * 4 iter:  bytes
 * 9 iter:  bytes
