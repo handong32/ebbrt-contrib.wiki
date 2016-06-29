@@ -27,3 +27,10 @@
 * 4 iter:
 * 9 iter: 
  
+
+
+# Large Dataset ((4 x 28.5 Mbytes) + 7 Mbytes) (1.0 resolution)
+
+
+### 1 Backend Node
+* 1 iter: 68,225,156 bytes
