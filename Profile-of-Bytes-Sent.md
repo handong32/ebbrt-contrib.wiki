@@ -1,4 +1,4 @@
-# Small Dataset (4 x 1.5 Mbyte)
+# Small Dataset (4 x 1.5 Mbytes)
 
 
 ### 1 Backend Node
@@ -11,3 +11,13 @@
 * 1 iter: 128,007,660 bytes
 * 4 iter: 227,009,208 bytes
 * 9 iter: 392,011,788 bytes
+
+
+# Large Dataset ((4 x 28.5 Mbytes) + 7 Mbytes) (2.0 resolution)
+
+
+### 1 Backend Node
+* 1 iter: 68,225,156 bytes
+* 4 iter: 
+* 9 iter: 
+ 
