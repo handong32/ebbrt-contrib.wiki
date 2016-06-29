@@ -21,3 +21,9 @@
 * 4 iter: 118,021,904 bytes
 * 9 iter: 201,016,636 bytes
  
+
+### 3 Backend Nodes
+* 1 iter: 204,674,508 bytes
+* 4 iter:
+* 9 iter: 
+ 
